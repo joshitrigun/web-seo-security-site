@@ -39,3 +39,16 @@ details{background:#fff;border:1px solid #dde4f0;border-radius:6px;padding:.75re
 summary{cursor:pointer;font-weight:600}
 footer{background:var(--ink);color:#fff;text-align:center}
 footer a{color:#fff}
+.promo{background:#111;color:#fff;text-align:center;padding:.5rem 1rem;font-size:.95rem}
+.promo p{margin:0}.promo a{color:var(--accent)}
+.deals{background:#fff7e0;border-top:4px solid var(--accent)}
+.deals s{color:#666;font-weight:400;font-size:1.1rem}
+.bonus{color:#0a6b2d;font-weight:600;margin:0}
+.sticky-cta{display:none}
+@media(max-width:720px){
+  .sticky-cta{display:block;position:fixed;bottom:0;left:0;right:0;background:var(--accent);color:#1a1a1a;text-align:center;font-weight:700;padding:.9rem;text-decoration:none;z-index:6;box-shadow:0 -2px 8px rgba(0,0,0,.2)}
+  footer{padding-bottom:3.5rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h2,h3{scroll-margin-top:4rem}
+section[id]{scroll-margin-top:3.5rem}
