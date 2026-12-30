@@ -40,6 +40,18 @@ select,input,textarea{width:100%;padding:.7rem;border:1px solid #8a94a6;border-r
 .sample{width:100%;border-collapse:collapse;font-size:.95rem}
 .sample th,.sample td{border:1px solid #dde4f0;padding:.6rem;text-align:left;vertical-align:top}
 .sample thead th{background:var(--alt)}
+@media(max-width:600px){
+  .sample,.sample tbody,.sample tr,.sample th,.sample td{display:block}
+  .sample thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .sample tr{border:1px solid #dde4f0;border-radius:6px;margin-bottom:.75rem;overflow:hidden}
+  .sample th,.sample td{border:0;overflow-wrap:anywhere}
+  .sample tbody th{background:var(--alt)}
+  .sample td+td::before{content:"Fix: ";font-weight:700}
+}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .5rem}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 .6rem;text-decoration:underline}
+.footer-links a:hover{text-decoration:none}
+details{margin-bottom:.9rem}
 .sticky-cta.hide{display:none!important}
 #status{min-height:1.5em;margin:0}
 details p{margin:.6rem 0 0}
@@ -57,7 +69,7 @@ footer a{color:#fff}
 .sticky-cta{display:none}
 @media(max-width:720px){
   .sticky-cta{display:block;position:fixed;bottom:0;left:0;right:0;background:var(--accent);color:#1a1a1a;text-align:center;font-weight:700;padding:.9rem;text-decoration:none;z-index:6;box-shadow:0 -2px 8px rgba(0,0,0,.2)}
-  footer{padding-bottom:3.5rem}
+  footer{padding-bottom:4.5rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 h2,h3{scroll-margin-top:4rem}
