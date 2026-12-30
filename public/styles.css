@@ -20,7 +20,7 @@ h2{font-size:1.7rem;margin:0 0 1rem}
 .btn:hover{filter:brightness(.95)}
 .btn-small{padding:.4rem .9rem}
 .link-light{color:#fff;margin-left:1rem;font-weight:600}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
 .alt{background:var(--alt)}
 .pains{display:grid;gap:.75rem;padding:0;list-style:none}
 .pains li{background:var(--alt);padding:1rem;border-left:4px solid var(--blue);border-radius:6px}
@@ -34,7 +34,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .steps li{margin-bottom:.75rem}
 form{display:grid;gap:.5rem;max-width:520px}
 label{font-weight:600}
-input,textarea{width:100%;padding:.7rem;border:1px solid #8a94a6;border-radius:6px;font:inherit}
+select,input,textarea{width:100%;padding:.7rem;border:1px solid #8a94a6;border-radius:6px;font:inherit;background:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cur{font-size:.9rem;font-weight:600;color:#444}
+.sample{width:100%;border-collapse:collapse;font-size:.95rem}
+.sample th,.sample td{border:1px solid #dde4f0;padding:.6rem;text-align:left;vertical-align:top}
+.sample thead th{background:var(--alt)}
+.sticky-cta.hide{display:none!important}
+#status{min-height:1.5em;margin:0}
+details p{margin:.6rem 0 0}
 .hp{position:absolute;left:-9999px}
 details{background:#fff;border:1px solid #dde4f0;border-radius:6px;padding:.75rem 1rem;margin-bottom:.6rem}
 summary{cursor:pointer;font-weight:600}

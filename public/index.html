@@ -31,15 +31,15 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <div class="promo"><p><strong>Black Friday &amp; Holiday Deals:</strong> 45% off all packages, with easy monthly payments. <a href="#deals">See deals</a></p></div>
+  <div class="promo"><p><strong>New Year launch pricing:</strong> fixed-price packages in CAD. <a href="#pricing">See pricing</a></p></div>
 
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="#top"><img src="logo.png" alt="" width="36" height="36"><span>Trigun Web Security</span></a>
+      <a class="brand" href="#top"><img src="logo.png" alt="" aria-hidden="true" width="36" height="36"><span>Trigun Web Security</span></a>
       <nav aria-label="Main">
         <ul>
           <li><a href="#services">Services</a></li>
-          <li><a href="#deals">Deals</a></li>
+          <li><a href="#pricing">Pricing</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a class="btn btn-small" href="#audit">Free Check</a></li>
         </ul>
@@ -54,7 +54,7 @@
         <p class="lead">I build fast websites, get you found on Google, and lock down your site and AI tools against bots, spam, leaks and hacks.</p>
         <p class="lead">Serving Vancouver, Surrey and Langley.</p>
         <p><a class="btn" href="#audit">Get a Free Website &amp; Security Check</a>
-        <a class="link-light" href="#deals">See holiday deals</a></p>
+        <a class="link-light" href="#pricing">See pricing</a></p>
       </div>
     </section>
 
@@ -96,7 +96,7 @@
             <ul>
               <li>HTTPS and security headers</li>
               <li>Spam-protected forms</li>
-              <li>Updates for outdated plugins and code</li>
+              <li>Static sites: no plugins to hack. WordPress/CMS sites: updates and hardening for outdated plugins</li>
               <li>Fixes for vulnerabilities found</li>
             </ul>
           </article>
@@ -114,36 +114,48 @@
       </div>
     </section>
 
-    <section class="deals" id="deals" aria-labelledby="dl">
+    <section class="deals" id="pricing" aria-labelledby="dl">
       <div class="wrap">
-        <h2 id="dl">Black Friday &amp; Holiday Deals</h2>
-        <p>Save 45% on any package, plus a free bonus with each one. Spread the cost over 3 monthly payments if you prefer. Book your free check to claim it.</p>
+        <h2 id="dl">Introductory pricing</h2>
+        <p>Fixed prices in Canadian dollars (CAD), with a free bonus on each package. Book your free check to get started.</p>
         <div class="cards">
           <article class="card">
             <h3>Starter Site</h3>
-            <p class="price"><s>$500</s> $275</p>
-            <p class="monthly">or 3 monthly payments of about $92</p>
+            <p class="price">$275 <span class="cur">CAD</span></p>
             <ul><li>1–3 page website</li><li>Mobile-friendly</li><li>Basic SEO and security headers</li></ul>
             <p class="bonus">+ Free Google Business Profile review</p>
           </article>
           <article class="card featured">
             <h3>Found &amp; Secure</h3>
-            <p class="price"><s>$900</s> $495</p>
-            <p class="monthly">or 3 monthly payments of $165</p>
+            <p class="price">$495 <span class="cur">CAD</span></p>
             <ul><li>Up to 6 pages</li><li>Google Business Profile optimization</li><li>Schema markup</li><li>Protected contact form</li></ul>
             <p class="bonus">+ 3 months of free security monitoring</p>
+            <p class="note">Monitoring checks uptime, HTTPS certificate expiry and security-header changes, and I email you if something breaks.</p>
           </article>
           <article class="card">
             <h3>Fix &amp; Harden</h3>
-            <p class="price"><s>$300</s> $165</p>
-            <p class="monthly">or 3 monthly payments of $55</p>
+            <p class="price">$165 <span class="cur">CAD</span></p>
             <ul><li>Audit of your existing site</li><li>Security and speed fixes</li><li>Written summary in plain English</li></ul>
             <p class="bonus">+ Free 30-day re-check</p>
           </article>
         </div>
-        <p><a class="btn" href="#audit">Claim a Deal: Free Check</a></p>
-        <p class="note">One deal per business. No interest or hidden fees on monthly payments.</p>
+        <p><a class="btn" href="#audit">Get a Free Website &amp; Security Check</a></p>
+        <p class="note">One introductory offer per business. Prices are before any applicable taxes.</p>
       </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="sample">
+      <h2 id="sample">What the free check looks like</h2>
+      <p>A short scorecard you can act on. This is an illustrative example, not a real client.</p>
+      <table class="sample">
+        <caption class="sr">Example mini-audit scorecard</caption>
+        <thead><tr><th scope="col">Check</th><th scope="col">Example finding</th><th scope="col">Fix</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Speed</th><td>Homepage image is 3.2 MB; slow on mobile</td><td>Compress and resize images</td></tr>
+          <tr><th scope="row">Google basics</th><td>No page title or city mentioned; no Business Profile link</td><td>Add local title, description and schema</td></tr>
+          <tr><th scope="row">Security headers</th><td>Missing Content-Security-Policy and X-Frame-Options</td><td>Add the headers in hosting config</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section class="alt" aria-labelledby="how">
@@ -165,8 +177,14 @@
         <input id="name" name="name" type="text" autocomplete="name" required maxlength="100">
         <label for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="email" required maxlength="150">
-        <label for="site">Website (if you have one)</label>
+        <label for="site">Website or Facebook Marketplace listing link (optional)</label>
         <input id="site" name="website" type="url" maxlength="200" placeholder="https://">
+        <label for="pref">Preferred contact</label>
+        <select id="pref" name="preferred_contact">
+          <option>Email</option>
+          <option>Facebook Messenger</option>
+          <option>Phone call</option>
+        </select>
         <label for="msg">What do you need?</label>
         <textarea id="msg" name="message" rows="4" maxlength="1000"></textarea>
         <div class="hp" aria-hidden="true"><label>Leave blank <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
