@@ -15,6 +15,6 @@ form.addEventListener('submit', async (e) => {
     form.reset();
     status.textContent = 'Thanks! I will reply within one business day.';
   } catch {
-    status.textContent = 'Something went wrong. Please email me directly.';
+    status.textContent = 'Something went wrong. Please email trigun.websecurity@gmail.com directly.';
   }
 });
